@@ -1,25 +1,31 @@
 # Fun-APIs-CLI Wiki
 
-## Acquiring the API Key:
-1. Go to [Ninjas API](https://www.api-ninjas.com) website.
-2. Sign up and get your API key 
-## Setting up the API Key
+## Acquiring the APIs Keys:
+### Ninjas API:
+1. Go to [Ninjas API](https://www.api-ninjas.com) website
+2. Sign up and get your Ninjas API key
+### Superhero API:
+1. Go to [SuperHero API](https://superheroapi.com/) website.
+2. In the Introduction section, press ```Login with GitHub``` 
+3. Once it's linked get your Superhero API key
 
-There are two methods to set up the API key:
+## Setting up the APIs Keys
+There are two methods to set up the APIs keys:
 
 ### Method 1: Using a Configuration File
 
-1. Navigate to the `API_handling/` directory.
+1. Navigate to the `apis_handling/apis_configuring` directory.
 2. Create a `config.json` file.
 3. Add the following content to the file:
 
 ```json
 {
-    "api_key": "<your-ninjas-api-key>"
+    "api_keys": {
+        "ninjas_api_key": "<your-ninjas-api-key>",
+        "superhero_api_key": "<your-superhero-api-key>"
+    }
 }
 ```
-
-**Note:** Replace `<your-ninjas-api-key>` with your actual API key.
 
 ### Method 2: Using the script
 
@@ -34,4 +40,4 @@ There are two methods to set up the API key:
         # Or
         python3 fun_apis.py --interactive
         ``` 
-    2. Use the ```configure``` option aka ```2``` and you will be prompted to input your ninjas API key.
+    2. Use the ```configure``` option aka ```2``` and you will be prompted to configure your api keys.
