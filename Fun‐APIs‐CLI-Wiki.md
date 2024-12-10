@@ -1,5 +1,3 @@
-# Fun-APIs-CLI Wiki
-
 ## Acquiring the APIs Keys:
 ### Ninjas API:
 1. Go to [Ninjas API](https://www.api-ninjas.com) website
