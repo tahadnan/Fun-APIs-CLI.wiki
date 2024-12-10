@@ -14,15 +14,15 @@ There are two methods to set up the APIs keys:
 
 ### Method 1: Using a Configuration File
 
-1. Navigate to the `apis_handling/apis_configuring` directory.
+1. Navigate to the `configuration` directory.
 2. Create a `config.json` file.
 3. Add the following content to the file:
 
 ```json
 {
     "api_keys": {
-        "ninjas_api_key": "<your-ninjas-api-key>",
-        "superhero_api_key": "<your-superhero-api-key>"
+        "ninjas_api_key": "<replace-with-your-ninjas-api-key>",
+        "superhero_api_key": "<replace-with-your-superhero-api-key>"
     }
 }
 ```
